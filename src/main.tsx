@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client'
-import { ArrowRight, CodeXml, ExternalLink, Github, X, Check } from 'lucide-react'
+import { ArrowRight, CodeXml, ExternalLink, Github, X, Check, Mail, House } from 'lucide-react'
 import './styles.css'
 
 function DeveloperIllustration() {
@@ -39,6 +39,7 @@ function AboutIllustration() {
 
 function App() {
   const [showAllProjects, setShowAllProjects] = useState(() => window.location.hash === '#projets')
+  const [showContact, setShowContact] = useState(() => window.location.hash === '#contact')
   const [selectedProject, setSelectedProject] = useState<number | null>(null)
   useEffect(() => {
     if (selectedProject === null) return
@@ -57,14 +58,20 @@ function App() {
     <header className="topbar">
       <a className="brand" href="#accueil" aria-label="Accueil"><CodeXml aria-hidden="true" /><span>AFRO DEV</span></a>
       <nav aria-label="Navigation principale">
-        <a className={`nav-link ${showAllProjects ? '' : 'active'}`} href="#accueil" onClick={() => setShowAllProjects(false)}>Accueil</a>
-        <a className={`nav-link ${showAllProjects ? 'active' : ''}`} href="#projets" onClick={() => setShowAllProjects(true)}>Projets</a>
-        <a className="nav-link" href="#contact">Contact</a>
+        <a className={`nav-link ${!showAllProjects && !showContact ? 'active' : ''}`} href="#accueil" onClick={() => {setShowAllProjects(false);setShowContact(false)}}>Accueil</a>
+        <a className={`nav-link ${showAllProjects ? 'active' : ''}`} href="#projets" onClick={() => {setShowAllProjects(true);setShowContact(false)}}>Projets</a>
+        <a className={`nav-link ${showContact ? 'active' : ''}`} href="#contact" onClick={() => {setShowContact(true);setShowAllProjects(false)}}>Contact</a>
       </nav>
       <a className="availability" href="#contact"><span className="status-dot" />Disponible</a>
     </header>
 
-    {showAllProjects ? <section className="all-projects-page" id="projets">
+    {showContact ? <section className="contact-page">
+      <a className="back-home" href="#accueil" onClick={()=>setShowContact(false)}><House size={16}/> Retour à l’accueil</a>
+      <div className="contact-page-heading"><p className="section-kicker">FAISONS CONNAISSANCE</p><h1>Parlons de ton <em>projet !</em></h1><p>Une idée, une question, une opportunité ? Écris-moi, je serai ravi d’échanger avec toi.</p></div>
+      <div className="contact-layout"><form className="contact-form" onSubmit={event=>event.preventDefault()}><div className="form-row"><label>Ton nom<input placeholder="Jean Dupont" /></label><label>Ton e-mail<input type="email" placeholder="jean@email.fr" /></label></div><label>Sujet<input placeholder="J’ai une idée de projet..." /></label><label>Ton message<textarea placeholder="Raconte-moi tout !" /></label><button className="button button-coral" type="submit">Envoyer le message <ArrowRight size={17}/></button><small>Démonstration uniquement — aucun message n’est envoyé.</small></form>
+        <aside className="contact-aside"><section className="social-card"><p className="section-kicker">RETROUVE-MOI ICI</p><h2>Restons connectés</h2><a className="social-link" href="https://github.com/SHOGUN26" target="_blank" rel="noreferrer"><span className="social-icon social-github"><Github size={23} strokeWidth={2.5}/></span><span><b>GitHub</b><small>github.com/SHOGUN26</small></span><ExternalLink size={18}/></a><a className="social-link" href="https://www.tiktok.com/" target="_blank" rel="noreferrer"><span className="social-icon social-tiktok"><strong>♪</strong></span><span><b>TikTok</b><small>Lien à personnaliser</small></span><ExternalLink size={18}/></a><a className="social-link" href="mailto:contact@afrodev.fr"><span className="social-icon social-email"><Mail size={22}/></span><span><b>E-mail</b><small>contact@afrodev.fr</small></span><ExternalLink size={18}/></a></section><div className="contact-art"><span>À bientôt !</span><DeveloperIllustration/></div></aside>
+      </div>
+    </section> : showAllProjects ? <section className="all-projects-page" id="projets">
       <a className="back-home" href="#accueil" onClick={() => setShowAllProjects(false)}>⌂ &nbsp;Retour à l’accueil</a>
       <div className="all-projects-intro"><p className="section-kicker">MON TERRAIN DE JEU</p><h1>Mes <em>projets</em></h1><p>Découvrez quelques projets sur lesquels j’ai travaillé — ou plutôt, les<br className="desktop-break"/> emplacements prêts à accueillir vos vraies réalisations.</p></div>
       <div className="all-projects-grid">
