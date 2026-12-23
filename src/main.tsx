@@ -38,6 +38,7 @@ function AboutIllustration() {
 }
 
 function App() {
+  const [showAllProjects, setShowAllProjects] = useState(false)
   const [selectedProject, setSelectedProject] = useState<number | null>(null)
   useEffect(() => {
     if (selectedProject === null) return
@@ -56,13 +57,20 @@ function App() {
     <header className="topbar">
       <a className="brand" href="#accueil" aria-label="Accueil"><CodeXml aria-hidden="true" /><span>AFRO DEV</span></a>
       <nav aria-label="Navigation principale">
-        <a className="nav-link active" href="#accueil">Accueil</a>
-        <a className="nav-link" href="#projets">Projets</a>
+        <a className={`nav-link ${showAllProjects ? '' : 'active'}`} href="#accueil" onClick={event => { event.preventDefault(); setShowAllProjects(false) }}>Accueil</a>
+        <a className={`nav-link ${showAllProjects ? 'active' : ''}`} href="#projets" onClick={event => { event.preventDefault(); setShowAllProjects(true) }}>Projets</a>
         <a className="nav-link" href="#contact">Contact</a>
       </nav>
       <a className="availability" href="#contact"><span className="status-dot" />Disponible</a>
     </header>
 
+    {showAllProjects ? <section className="all-projects-page" id="projets">
+      <button className="back-home" onClick={() => setShowAllProjects(false)}>⌂ &nbsp;Retour à l’accueil</button>
+      <div className="all-projects-intro"><p className="section-kicker">MON TERRAIN DE JEU</p><h1>Mes <em>projets</em></h1><p>Découvrez quelques projets sur lesquels j’ai travaillé — ou plutôt, les<br className="desktop-break"/> emplacements prêts à accueillir vos vraies réalisations.</p></div>
+      <div className="all-projects-grid">
+        {[0,1,2,3].map((i) => { const d=projectDetails[i%3]; const title=`Projet à venir 0${i+1}`; const desc=[d.description,'Une future expérience digitale utile et bien pensée.','La place idéale pour raconter un projet personnel.','Une expérimentation destinée à montrer votre progression.'][i]; const tech=[['React','TypeScript'],['HTML','CSS','JavaScript'],['React','Git'],['TypeScript','CSS']][i]; return <article key={i} className="project-card" role="button" tabIndex={0} onClick={()=>setSelectedProject(i%3)}><div className={`project-preview ${['preview-coral','preview-lilac','preview-yellow','preview-green'][i]}`}><span className="project-category">{d.category}</span><span className="project-sparkle">✦</span><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div><div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>{title}</h3><p>{desc}</p><div className="tech-tags">{tech.map(t=><span key={t}>{t}</span>)}</div><span className="discover-link">Découvrir <ArrowRight size={17}/></span></div></article> })}
+      </div>
+    </section> : <>
     <section className="hero" id="accueil">
       <span className="tape" aria-hidden="true" />
       <div className="hero-copy">
@@ -107,7 +115,7 @@ function App() {
     <section className="projects-section" id="projets">
       <div className="projects-heading">
         <div><p className="section-kicker">03 — SÉLECTION</p><h2>Projets à la une</h2></div>
-        <a className="all-projects button" href="#projets">Voir tous les projets <ArrowRight size={17} /></a>
+        <button className="all-projects button" onClick={() => { setShowAllProjects(true); window.scrollTo({top:0,behavior:'smooth'}) }}>Voir tous les projets <ArrowRight size={17} /></button>
       </div>
       <div className="project-grid">
         <article className="project-card" role="button" tabIndex={0} onClick={() => setSelectedProject(0)} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelectedProject(0) } }} aria-label="Ouvrir Projet à venir 01">
@@ -140,6 +148,7 @@ function App() {
       <div className="cta-decoration" aria-hidden="true"><span>✦</span><ArrowRight size={48} strokeWidth={1.8} /></div>
       <a className="button button-coral cta-button" href="#contact">Me contacter <ArrowRight size={17} /></a>
     </section>
+    </>}
     <footer className="site-footer" id="contact">
       <a className="footer-signature" href="#accueil"><CodeXml aria-hidden="true" /> avec curiosité</a>
       <p>© 2026 AFRO DEV — Portfolio à personnaliser</p>
