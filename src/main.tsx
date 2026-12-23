@@ -26,6 +26,17 @@ function DeveloperIllustration() {
   </svg>
 }
 
+function AboutIllustration() {
+  return <svg className="about-art" viewBox="0 0 300 300" role="img" aria-label="Petit personnage souriant entouré d’un anneau corail">
+    <circle cx="150" cy="150" r="113" fill="#f08b69" stroke="#171717" strokeWidth="3" />
+    <circle cx="150" cy="150" r="73" fill="#f7f4ed" stroke="#171717" strokeWidth="4" />
+    <circle cx="126" cy="150" r="3" fill="#171717" /><circle cx="174" cy="150" r="3" fill="#171717" />
+    <path d="M133 169q17 12 34 0" fill="none" stroke="#171717" strokeWidth="2" strokeLinecap="round" />
+    <path d="M258 37l5 13 14 1-11 8 4 13-12-8-11 8 4-13-11-8 14-1z" fill="#171717" />
+    <path d="M36 242l4 11 12 1-9 7 3 12-10-7-10 7 4-12-10-7 12-1z" fill="#171717" />
+  </svg>
+}
+
 function App() {
   return <main className="page-shell">
     <header className="topbar">
@@ -52,6 +63,16 @@ function App() {
       </div>
       <div className="illustration-wrap"><DeveloperIllustration /></div>
       <p className="side-note">CRÉER. APPRENDRE. PARTAGER.</p>
+    </section>
+    <section className="about-section" id="apropos">
+      <div className="about-illustration"><AboutIllustration /></div>
+      <div className="about-copy">
+        <p className="section-kicker">01 — QUI SUIS-JE ?</p>
+        <h2>À propos de moi</h2>
+        <p>Je suis un jeune développeur passionné par la création d’applications web. J’aime transformer des idées en expériences numériques <strong>fonctionnelles, intuitives et agréables</strong> à utiliser.</p>
+        <p>Je cherche constamment à apprendre, expérimenter et améliorer mes compétences — un projet à la fois.</p>
+      </div>
+      <div className="about-aside"><span>TOUJOURS CURIEUX</span><ArrowRight size={25} strokeWidth={2.5} /></div>
     </section>
     <div className="below-fold" id="projets"><span>LA CRÉATIVITÉ AU SERVICE DU WEB</span></div>
     <footer id="contact">© 2026 AFRO DEV · Créons quelque chose ensemble.</footer>
