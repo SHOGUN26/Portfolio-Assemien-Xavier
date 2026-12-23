@@ -1,6 +1,6 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client'
-import { ArrowRight, CodeXml } from 'lucide-react'
+import { ArrowRight, CodeXml, ExternalLink, Github, X, Check } from 'lucide-react'
 import './styles.css'
 
 function DeveloperIllustration() {
@@ -38,6 +38,20 @@ function AboutIllustration() {
 }
 
 function App() {
+  const [selectedProject, setSelectedProject] = useState<number | null>(null)
+  useEffect(() => {
+    if (selectedProject === null) return
+    const onKeyDown = (event: KeyboardEvent) => { if (event.key === 'Escape') setSelectedProject(null) }
+    document.addEventListener('keydown', onKeyDown)
+    document.body.style.overflow = 'hidden'
+    return () => { document.removeEventListener('keydown', onKeyDown); document.body.style.overflow = '' }
+  }, [selectedProject])
+  const projectDetails = [
+    { category: 'APPLICATION WEB', title: 'Projet à venir 01', description: 'Un espace réservé à votre prochaine application web.', objective: 'Ajoutez ici le contexte, le besoin utilisateur et l’objectif concret du projet.', features: ['Fonctionnalité principale', 'Parcours responsive', 'Interface accessible'], tech: ['React', 'TypeScript'], color: 'preview-coral' },
+    { category: 'SITE INTERACTIF', title: 'Projet à venir 02', description: 'Une future expérience digitale utile et bien pensée.', objective: 'Présentez le défi de conception et la manière dont cette expérience y répond.', features: ['Navigation interactive', 'Contenu adaptatif', 'Expérience accessible'], tech: ['HTML', 'CSS', 'JavaScript'], color: 'preview-lilac' },
+    { category: 'PROJET PERSONNEL', title: 'Projet à venir 03', description: 'La place idéale pour raconter un projet personnel.', objective: 'Racontez l’idée à l’origine de ce projet et ce que vous avez construit.', features: ['Concept original', 'Interface soignée', 'Développement itératif'], tech: ['React', 'Git'], color: 'preview-yellow' },
+  ]
+  const project = selectedProject === null ? null : projectDetails[selectedProject]
   return <main className="page-shell">
     <header className="topbar">
       <a className="brand" href="#accueil" aria-label="Accueil"><CodeXml aria-hidden="true" /><span>AFRO DEV</span></a>
@@ -96,20 +110,30 @@ function App() {
         <a className="all-projects button" href="#projets">Voir tous les projets <ArrowRight size={17} /></a>
       </div>
       <div className="project-grid">
-        <article className="project-card">
+        <article className="project-card" role="button" tabIndex={0} onClick={() => setSelectedProject(0)} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelectedProject(0) } }} aria-label="Ouvrir Projet à venir 01">
           <div className="project-preview preview-coral"><span className="project-category">APPLICATION WEB</span><span className="project-sparkle">✦</span><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div>
-          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 01</h3><p>Un espace réservé à votre prochaine application web.</p><div className="tech-tags"><span>React</span><span>TypeScript</span></div><a href="#contact" className="discover-link">Découvrir <ArrowRight size={17}/></a></div>
+          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 01</h3><p>Un espace réservé à votre prochaine application web.</p><div className="tech-tags"><span>React</span><span>TypeScript</span></div><span className="discover-link">Découvrir <ArrowRight size={17}/></span></div>
         </article>
-        <article className="project-card">
+        <article className="project-card" role="button" tabIndex={0} onClick={() => setSelectedProject(1)} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelectedProject(1) } }} aria-label="Ouvrir Projet à venir 02">
           <div className="project-preview preview-lilac"><span className="project-category">SITE INTERACTIF</span><span className="project-sparkle">✦</span><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div>
-          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 02</h3><p>Une future expérience digitale utile et bien pensée.</p><div className="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#contact" className="discover-link">Découvrir <ArrowRight size={17}/></a></div>
+          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 02</h3><p>Une future expérience digitale utile et bien pensée.</p><div className="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span className="discover-link">Découvrir <ArrowRight size={17}/></span></div>
         </article>
-        <article className="project-card">
+        <article className="project-card" role="button" tabIndex={0} onClick={() => setSelectedProject(2)} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelectedProject(2) } }} aria-label="Ouvrir Projet à venir 03">
           <div className="project-preview preview-yellow"><span className="project-category">PROJET PERSONNEL</span><span className="project-sparkle">✦</span><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div>
-          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 03</h3><p>La place idéale pour raconter un projet personnel.</p><div className="tech-tags"><span>React</span><span>Git</span></div><a href="#contact" className="discover-link">Découvrir <ArrowRight size={17}/></a></div>
+          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 03</h3><p>La place idéale pour raconter un projet personnel.</p><div className="tech-tags"><span>React</span><span>Git</span></div><span className="discover-link">Découvrir <ArrowRight size={17}/></span></div>
         </article>
       </div>
     </section>
+    {project && <div className="project-modal-backdrop" onMouseDown={event => { if (event.target === event.currentTarget) setSelectedProject(null) }}>
+      <section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+        <div className={`modal-preview project-preview ${project.color}`}><span className="project-category">{project.category}</span><button className="modal-close" onClick={() => setSelectedProject(null)} aria-label="Fermer la fiche projet"><X size={21}/></button><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div>
+        <div className="modal-body"><span className="temporary-label">CONTENU TEMPORAIRE À PERSONNALISER</span><h2 id="modal-project-title">{project.title}</h2><p className="modal-description">{project.description}</p>
+          <div className="modal-details"><div><h3>Problématique &amp; objectif</h3><p>{project.objective}</p></div><div><h3>Fonctionnalités</h3><ul>{project.features.map(feature => <li key={feature}><Check size={15}/>{feature}</li>)}</ul></div></div>
+          <div className="modal-tech"><h3>Technologies utilisées</h3><div className="tech-tags">{project.tech.map(tech => <span key={tech}>{tech}</span>)}</div></div>
+          <div className="modal-links"><button disabled><Github size={18}/> GitHub — à ajouter</button><button disabled><ExternalLink size={18}/> Démo — à ajouter</button></div>
+        </div>
+      </section>
+    </div>}
     <section className="contact-cta" aria-labelledby="contact-title">
       <span className="cta-corner" aria-hidden="true" />
       <div className="cta-copy"><p className="section-kicker">UNE IDÉE, UN CAFÉ ?</p><h2 id="contact-title">Un projet en tête ?<br /><em>Discutons-en !</em></h2></div>
