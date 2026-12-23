@@ -29,7 +29,7 @@ function DeveloperIllustration() {
 function App() {
   return <main className="page-shell">
     <header className="topbar">
-      <a className="brand" href="#accueil" aria-label="Accueil"><CodeXml aria-hidden="true" /><span>[TON NOM]</span></a>
+      <a className="brand" href="#accueil" aria-label="Accueil"><CodeXml aria-hidden="true" /><span>AFRO DEV</span></a>
       <nav aria-label="Navigation principale">
         <a className="nav-link active" href="#accueil">Accueil</a>
         <a className="nav-link" href="#projets">Projets</a>
@@ -42,7 +42,7 @@ function App() {
       <span className="tape" aria-hidden="true" />
       <div className="hero-copy">
         <div className="hello"><span aria-hidden="true">✦</span> HELLO, JE SUIS</div>
-        <p className="name">[TON NOM]</p>
+        <p className="name">AFRO DEV</p>
         <h1>Développeur<br /><em>Web</em></h1>
         <p className="intro">Je conçois des expériences web <strong>créatives</strong>, fonctionnelles et agréables à utiliser.</p>
         <div className="actions">
@@ -54,7 +54,7 @@ function App() {
       <p className="side-note">CRÉER. APPRENDRE. PARTAGER.</p>
     </section>
     <div className="below-fold" id="projets"><span>LA CRÉATIVITÉ AU SERVICE DU WEB</span></div>
-    <footer id="contact">© 2026 [TON NOM] · Créons quelque chose ensemble.</footer>
+    <footer id="contact">© 2026 AFRO DEV · Créons quelque chose ensemble.</footer>
   </main>
 }
 
