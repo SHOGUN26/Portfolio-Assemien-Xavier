@@ -90,7 +90,26 @@ function App() {
       </div>
       <p className="skills-note">Je développe mes compétences backend progressivement, sans prétendre maîtriser ce que j’apprends encore.</p>
     </section>
-    <div className="below-fold" id="projets"><span>LA CRÉATIVITÉ AU SERVICE DU WEB</span></div>
+    <section className="projects-section" id="projets">
+      <div className="projects-heading">
+        <div><p className="section-kicker">03 — SÉLECTION</p><h2>Projets à la une</h2></div>
+        <a className="all-projects button" href="#projets">Voir tous les projets <ArrowRight size={17} /></a>
+      </div>
+      <div className="project-grid">
+        <article className="project-card">
+          <div className="project-preview preview-coral"><span className="project-category">APPLICATION WEB</span><span className="project-sparkle">✦</span><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div>
+          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 01</h3><p>Un espace réservé à votre prochaine application web.</p><div className="tech-tags"><span>React</span><span>TypeScript</span></div><a href="#contact" className="discover-link">Découvrir <ArrowRight size={17}/></a></div>
+        </article>
+        <article className="project-card">
+          <div className="project-preview preview-lilac"><span className="project-category">SITE INTERACTIF</span><span className="project-sparkle">✦</span><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div>
+          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 02</h3><p>Une future expérience digitale utile et bien pensée.</p><div className="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#contact" className="discover-link">Découvrir <ArrowRight size={17}/></a></div>
+        </article>
+        <article className="project-card">
+          <div className="project-preview preview-yellow"><span className="project-category">PROJET PERSONNEL</span><span className="project-sparkle">✦</span><div className="browser-mock"><div className="browser-bar"><i/><i/><i/></div><div className="mock-content"><div className="mock-copy"><b/><b/><span/></div><div className="mock-art"><i/></div></div></div><span className="code-mark">&lt;/&gt;</span></div>
+          <div className="project-info"><span className="temporary-label">CONTENU TEMPORAIRE</span><h3>Projet à venir 03</h3><p>La place idéale pour raconter un projet personnel.</p><div className="tech-tags"><span>React</span><span>Git</span></div><a href="#contact" className="discover-link">Découvrir <ArrowRight size={17}/></a></div>
+        </article>
+      </div>
+    </section>
     <footer id="contact">© 2026 AFRO DEV · Créons quelque chose ensemble.</footer>
   </main>
 }
