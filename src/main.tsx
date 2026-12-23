@@ -74,6 +74,22 @@ function App() {
       </div>
       <div className="about-aside"><span>TOUJOURS CURIEUX</span><ArrowRight size={25} strokeWidth={2.5} /></div>
     </section>
+    <section className="skills-section" aria-labelledby="skills-title">
+      <div className="skills-heading">
+        <p className="section-kicker">02 — MA BOÎTE À OUTILS</p>
+        <h2 id="skills-title">Ce que j’utilise</h2>
+        <p>Des bases solides, beaucoup de curiosité et l’envie de progresser<br className="desktop-break" /> chaque jour.</p>
+      </div>
+      <div className="skill-grid">
+        <article className="skill-card skill-coral"><span className="skill-icon">&lt;H&gt;</span><h3>HTML</h3><p>SOLIDE</p></article>
+        <article className="skill-card skill-blue"><span className="skill-icon">#</span><h3>CSS</h3><p>SOLIDE</p></article>
+        <article className="skill-card skill-yellow"><span className="skill-icon skill-js">JS</span><h3>JavaScript</h3><p>SOLIDE</p></article>
+        <article className="skill-card skill-lilac"><span className="skill-icon skill-react">✿</span><h3>React</h3><p>EN PROGRESSION</p></article>
+        <article className="skill-card skill-green"><span className="skill-icon skill-ts">TS</span><h3>TypeScript</h3><p>EN PROGRESSION</p></article>
+        <article className="skill-card skill-paper"><span className="skill-icon skill-git">⌘</span><h3>Git / GitHub</h3><p>EN PROGRESSION</p></article>
+      </div>
+      <p className="skills-note">Je développe mes compétences backend progressivement, sans prétendre maîtriser ce que j’apprends encore.</p>
+    </section>
     <div className="below-fold" id="projets"><span>LA CRÉATIVITÉ AU SERVICE DU WEB</span></div>
     <footer id="contact">© 2026 AFRO DEV · Créons quelque chose ensemble.</footer>
   </main>
