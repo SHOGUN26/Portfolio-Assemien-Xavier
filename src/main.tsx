@@ -110,7 +110,17 @@ function App() {
         </article>
       </div>
     </section>
-    <footer id="contact">© 2026 AFRO DEV · Créons quelque chose ensemble.</footer>
+    <section className="contact-cta" aria-labelledby="contact-title">
+      <span className="cta-corner" aria-hidden="true" />
+      <div className="cta-copy"><p className="section-kicker">UNE IDÉE, UN CAFÉ ?</p><h2 id="contact-title">Un projet en tête ?<br /><em>Discutons-en !</em></h2></div>
+      <div className="cta-decoration" aria-hidden="true"><span>✦</span><ArrowRight size={48} strokeWidth={1.8} /></div>
+      <a className="button button-coral cta-button" href="#contact">Me contacter <ArrowRight size={17} /></a>
+    </section>
+    <footer className="site-footer" id="contact">
+      <a className="footer-signature" href="#accueil"><CodeXml aria-hidden="true" /> avec curiosité</a>
+      <p>© 2026 AFRO DEV — Portfolio à personnaliser</p>
+      <a className="back-to-top" href="#accueil">Retour en haut ↑</a>
+    </footer>
   </main>
 }
 
