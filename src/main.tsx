@@ -1,0 +1,61 @@
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import { ArrowRight, CodeXml } from 'lucide-react'
+import './styles.css'
+
+function DeveloperIllustration() {
+  return <svg className="developer-art" viewBox="0 0 540 520" role="img" aria-label="Illustration d’un développeur travaillant sur son ordinateur">
+    <circle cx="270" cy="265" r="191" fill="#8fb4ed" stroke="#171717" strokeWidth="3" />
+    <path d="M97 160c-18-17-20-35-8-54l13 18 8-27 17 17-7 25" fill="#c8b5e9" stroke="#171717" strokeWidth="5" strokeLinejoin="round" />
+    <path d="M113 160q-5 20 12 34" fill="none" stroke="#171717" strokeWidth="5" strokeLinecap="round" />
+    <circle cx="451" cy="133" r="22" fill="#f4d56d" stroke="#171717" strokeWidth="5" />
+    <path d="M442 158q28 27 20 55" fill="none" stroke="#171717" strokeWidth="5" strokeLinecap="round" />
+    <circle cx="75" cy="369" r="29" fill="#f49a76" stroke="#171717" strokeWidth="5" />
+    <path d="M220 178c-1-43 23-77 66-77 47 0 72 35 72 77v27H220z" fill="#151515" />
+    <path d="M235 172c0-37 21-60 52-60s53 23 53 60v28c0 31-22 54-53 54s-52-23-52-54z" fill="#f49a76" stroke="#171717" strokeWidth="5" />
+    <path d="M232 173q1-59 56-61c32 0 49 18 56 45-19 1-31-8-40-20-17 17-42 24-72 20z" fill="#151515" />
+    <circle cx="263" cy="184" r="3.5" fill="#171717" /><circle cx="309" cy="184" r="3.5" fill="#171717" />
+    <path d="M256 211q25 21 51 0" fill="none" stroke="#171717" strokeWidth="5" strokeLinecap="round" />
+    <path d="M187 333q14-77 81-77 73 0 87 77" fill="#f4d56d" stroke="#171717" strokeWidth="5" />
+    <path d="M219 270q49 49 96 0" fill="#f4d56d" stroke="#171717" strokeWidth="5" />
+    <path d="M139 319h265l-26 129H164z" fill="#f7f4ed" stroke="#171717" strokeWidth="6" />
+    <circle cx="271" cy="361" r="27" fill="#8fb4ed" stroke="#171717" strokeWidth="5" />
+    <path d="M271 347v28m-14-14h28" stroke="#171717" strokeWidth="5" strokeLinecap="round" />
+    <path d="M127 452h288v18H127z" fill="#171717" /><path d="M182 470v32m198-32v32" stroke="#171717" strokeWidth="5" strokeLinecap="round" />
+    <path d="M420 94l5 15 16 1-13 9 4 16-12-10-13 10 5-16-13-9 16-1z" fill="#c8b5e9" stroke="#171717" strokeWidth="4" />
+  </svg>
+}
+
+function App() {
+  return <main className="page-shell">
+    <header className="topbar">
+      <a className="brand" href="#accueil" aria-label="Accueil"><CodeXml aria-hidden="true" /><span>[TON NOM]</span></a>
+      <nav aria-label="Navigation principale">
+        <a className="nav-link active" href="#accueil">Accueil</a>
+        <a className="nav-link" href="#projets">Projets</a>
+        <a className="nav-link" href="#contact">Contact</a>
+      </nav>
+      <a className="availability" href="#contact"><span className="status-dot" />Disponible</a>
+    </header>
+
+    <section className="hero" id="accueil">
+      <span className="tape" aria-hidden="true" />
+      <div className="hero-copy">
+        <div className="hello"><span aria-hidden="true">✦</span> HELLO, JE SUIS</div>
+        <p className="name">[TON NOM]</p>
+        <h1>Développeur<br /><em>Web</em></h1>
+        <p className="intro">Je conçois des expériences web <strong>créatives</strong>, fonctionnelles et agréables à utiliser.</p>
+        <div className="actions">
+          <a className="button button-coral" href="#projets">Découvrir mes projets <ArrowRight size={17} /></a>
+          <a className="button button-lilac" href="#contact">Me contacter <ArrowRight size={17} /></a>
+        </div>
+      </div>
+      <div className="illustration-wrap"><DeveloperIllustration /></div>
+      <p className="side-note">CRÉER. APPRENDRE. PARTAGER.</p>
+    </section>
+    <div className="below-fold" id="projets"><span>LA CRÉATIVITÉ AU SERVICE DU WEB</span></div>
+    <footer id="contact">© 2026 [TON NOM] · Créons quelque chose ensemble.</footer>
+  </main>
+}
+
+ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>)
