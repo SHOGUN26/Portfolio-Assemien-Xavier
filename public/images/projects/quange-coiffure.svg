@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Quange Coiffure">
+  <defs>
+    <pattern id="dots-quange" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#2F2119" opacity="0.13"/>
+    </pattern>
+    <filter id="shadow-quange" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#2F2119" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="#ECE0D4"/>
+  <circle cx="1100" cy="60" r="330" fill="#E0CDBB" opacity="0.75"/>
+  <circle cx="40" cy="760" r="230" fill="#E0CDBB" opacity="0.65"/>
+  <rect x="0" y="0" width="1200" height="300" fill="url(#dots-quange)" opacity="0.7"/>
+  <g>
+    <rect x="84" y="104" width="170" height="36" rx="18" fill="#2F2119" opacity="0.08"/>
+    <text x="106" y="128" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2" fill="#2F2119">SITE VITRINE</text>
+    <text x="84" y="402" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" fill="#2F2119" letter-spacing="-1.5">Quange</text>
+    <text x="84" y="482" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" fill="#2F2119" letter-spacing="-1.5">Coiffure</text>
+    <line x1="86" y1="530" x2="166" y2="530" stroke="#8A5237" stroke-width="4" stroke-linecap="round"/>
+    <text x="84" y="576" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#2F2119" opacity="0.62">AFRO DEV · PROJET</text>
+    <text x="84" y="686" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#2F2119" opacity="0.55">Réalisation personnelle — site vitrine</text>
+  </g>
+  <g filter="url(#shadow-quange)">
+    <rect x="648" y="150" width="486" height="450" rx="26" fill="#FFFFFF"/>
+    <rect x="648" y="150" width="486" height="48" rx="26" fill="#FFFFFF"/>
+    <line x1="648" y1="198" x2="1134" y2="198" stroke="#2F2119" stroke-opacity="0.08" stroke-width="1.5"/>
+    <circle cx="680" cy="174" r="6" fill="#8A5237" opacity="0.75"/>
+    <circle cx="702" cy="174" r="6" fill="#2F2119" opacity="0.18"/>
+    <circle cx="724" cy="174" r="6" fill="#2F2119" opacity="0.18"/>
+    <rect x="758" y="164" width="200" height="20" rx="10" fill="#2F2119" opacity="0.06"/>
+    <text x="772" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#2F2119" opacity="0.55">quange.afrodev</text>
+    
+      <circle cx="896" cy="362" r="118" fill="#E0CDBB"/>
+      <circle cx="896" cy="344" r="62" fill="#8A5237" opacity="0.9"/>
+      <path d="M812 470c14-92 54-140 84-140s70 48 84 140" fill="#8A5237" opacity="0.9"/>
+      <path d="M896 230c-60 0-96 44-100 100M896 230c60 0 96 44 100 100" fill="none" stroke="#2F2119" stroke-width="3" opacity="0.35"/>
+      <path d="M760 262c26-36 74-58 136-58s110 22 136 58" fill="none" stroke="#8A5237" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+      <path d="M742 300c34-40 90-64 154-64s120 24 154 64" fill="none" stroke="#8A5237" stroke-width="3" stroke-linecap="round" opacity="0.28"/>
+      <rect x="684" y="520" width="410" height="1.5" fill="#2F2119" opacity="0.1"/>
+      <text x="684" y="556" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#2F2119">Tresses · Coupe · Soins</text>
+      <text x="684" y="582" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.4" fill="#2F2119" opacity="0.5">MARCORY ANOUMABO · ABIDJAN</text>
+  </g>
+</svg>

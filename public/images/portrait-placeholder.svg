@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-label="Portrait à remplacer depuis l'administration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B4A63"/>
+      <stop offset="1" stop-color="#0E2A3A"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.8" fill="#FFFFFF" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1125" fill="url(#bg)"/>
+  <rect width="900" height="420" fill="url(#dots)"/>
+  <circle cx="760" cy="190" r="230" fill="#2A607E" opacity="0.45"/>
+  <circle cx="110" cy="980" r="250" fill="#2A607E" opacity="0.35"/>
+  <circle cx="450" cy="470" r="232" fill="none" stroke="#F7F5F0" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="450" cy="470" r="196" fill="#F7F5F0"/>
+  <circle cx="450" cy="470" r="188" fill="none" stroke="#C2784A" stroke-width="3" stroke-dasharray="4 14" stroke-linecap="round"/>
+  <text x="450" y="510" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="150" font-weight="700" fill="#153B50" letter-spacing="-4">AD</text>
+  <text x="450" y="815" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="12" fill="#F7F5F0">AFRO DEV</text>
+  <line x1="390" y1="850" x2="510" y2="850" stroke="#C2784A" stroke-width="3" stroke-linecap="round"/>
+  <text x="450" y="892" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" letter-spacing="2" fill="#DCE8EE">Développeur web full-stack</text>
+  <text x="450" y="1052" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#B9CFDB" opacity="0.8">PORTRAIT À REMPLACER DEPUIS L'ADMINISTRATION</text>
+</svg>

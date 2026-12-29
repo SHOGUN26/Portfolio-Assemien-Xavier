@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B4A63"/>
+      <stop offset="1" stop-color="#0E2A3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1040" cy="120" r="300" fill="#2A607E" opacity="0.4"/>
+  <circle cx="120" cy="620" r="220" fill="#2A607E" opacity="0.3"/>
+  <text x="90" y="150" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="6" fill="#C2784A">AFRO DEV</text>
+  <text x="90" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#F7F5F0" letter-spacing="-2">Développeur web</text>
+  <text x="90" y="384" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-style="italic" fill="#DCE8EE" letter-spacing="-2">full-stack.</text>
+  <text x="94" y="470" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#DCE8EE" opacity="0.9">ASSEMIEN XAVIER AIMÉ RUFIN — applications web, API &amp; sites vitrines.</text>
+  <line x1="92" y1="520" x2="190" y2="520" stroke="#C2784A" stroke-width="4" stroke-linecap="round"/>
+</svg>

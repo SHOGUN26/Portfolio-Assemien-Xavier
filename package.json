@@ -1,24 +1,39 @@
 {
   "name": "portfolio-assemien-xavier",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
+  "description": "Portfolio AFRO DEV — ASSEMIEN XAVIER AIMÉ RUFIN (React, Vite, Express, SQLite)",
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "dev": "node --watch-path=server --watch-path=shared server/index.ts",
+    "build": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.server.json && vite build",
+    "start": "node server/index.ts --prod",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.server.json",
+    "test": "node --test server/*.test.ts"
   },
   "dependencies": {
+    "@fontsource-variable/fraunces": "^6.0.2",
+    "@fontsource-variable/manrope": "^6.0.0",
     "@tailwindcss/vite": "^4.0.0",
     "@vitejs/plugin-react": "latest",
+    "express": "^5.3.0",
     "lucide-react": "^0.468.0",
+    "multer": "^2.5.0",
     "react": "latest",
     "react-dom": "latest",
+    "react-router-dom": "^7.18.8",
     "tailwindcss": "^4.0.0",
     "typescript": "latest",
-    "vite": "latest"
+    "vite": "latest",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0"
   }

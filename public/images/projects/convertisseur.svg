@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Convertisseur">
+  <defs>
+    <pattern id="dots-convertisseur" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#153B50" opacity="0.13"/>
+    </pattern>
+    <filter id="shadow-convertisseur" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#153B50" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="#F0DFE3"/>
+  <circle cx="1100" cy="60" r="330" fill="#E5C8D0" opacity="0.75"/>
+  <circle cx="40" cy="760" r="230" fill="#E5C8D0" opacity="0.65"/>
+  <rect x="0" y="0" width="1200" height="300" fill="url(#dots-convertisseur)" opacity="0.7"/>
+  <g>
+    <rect x="84" y="104" width="138.5" height="36" rx="18" fill="#153B50" opacity="0.08"/>
+    <text x="106" y="128" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2" fill="#153B50">OUTIL WEB</text>
+    <text x="84" y="402" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" fill="#153B50" letter-spacing="-1.5">Convertisseur</text>
+    <line x1="86" y1="450" x2="166" y2="450" stroke="#96475C" stroke-width="4" stroke-linecap="round"/>
+    <text x="84" y="496" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#153B50" opacity="0.62">AFRO DEV · PROJET</text>
+    <text x="84" y="686" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#153B50" opacity="0.55">Réalisation personnelle — outil web</text>
+  </g>
+  <g filter="url(#shadow-convertisseur)">
+    <rect x="648" y="150" width="486" height="450" rx="26" fill="#FFFFFF"/>
+    <rect x="648" y="150" width="486" height="48" rx="26" fill="#FFFFFF"/>
+    <line x1="648" y1="198" x2="1134" y2="198" stroke="#153B50" stroke-opacity="0.08" stroke-width="1.5"/>
+    <circle cx="680" cy="174" r="6" fill="#96475C" opacity="0.75"/>
+    <circle cx="702" cy="174" r="6" fill="#153B50" opacity="0.18"/>
+    <circle cx="724" cy="174" r="6" fill="#153B50" opacity="0.18"/>
+    <rect x="758" y="164" width="200" height="20" rx="10" fill="#153B50" opacity="0.06"/>
+    <text x="772" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#153B50" opacity="0.55">convertisseur.afrodev</text>
+    
+      <rect x="684" y="236" width="184" height="72" rx="18" fill="#E5C8D0" opacity="0.75"/>
+      <rect x="706" y="256" width="52" height="10" rx="8" fill="#153B50" opacity="0.3"/>
+      <rect x="706" y="276" width="104" height="20" rx="8" fill="#153B50" opacity="0.8"/>
+      <circle cx="898" cy="272" r="22" fill="#96475C"/>
+      <path d="M888 272h20m-8-8 8 8-8 8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="684" y="336" width="410" height="96" rx="18" fill="#96475C" opacity="0.14"/>
+      <rect x="708" y="360" width="58" height="11" rx="8" fill="#96475C" opacity="0.85"/>
+      <rect x="708" y="384" width="190" height="28" rx="8" fill="#153B50" opacity="0.84"/>
+      <circle cx="1034" cy="384" r="26" fill="#96475C" opacity="0.9"/>
+      <path d="M1024 384l7 7 13-14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="684" y="462" width="410" height="14" rx="7" fill="#E5C8D0"/>
+      <rect x="684" y="462" width="252" height="14" rx="7" fill="#96475C"/>
+      <circle cx="936" cy="469" r="16" fill="#FFFFFF" stroke="#96475C" stroke-width="5"/>
+  </g>
+</svg>
